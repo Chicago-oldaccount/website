@@ -68,6 +68,7 @@ body {
 
 
 /* Projects dropdown */
+
 .dropdown {
     position: relative;
 }
@@ -75,38 +76,42 @@ body {
 .dropdown-menu {
     display: none;
     position: absolute;
-    top: calc(100% + 12px);
-    left: 0;
 
-    min-width: 200px;
+    top: calc(100% + 15px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 220px;
     padding: 10px;
 
     background: #171027;
-    border: 1px solid #38245c;
-    border-radius: 10px;
+    border: 1px solid #49316d;
+    border-radius: 12px;
 
     list-style: none;
-    z-index: 1000;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    z-index: 9999;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
 }
 
-.dropdown-menu li a,
-.dropdown-menu li span {
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a,
+.dropdown-menu span {
     display: block;
     padding: 12px;
-}
-
-.dropdown-menu li a {
     color: white;
     text-decoration: none;
 }
 
-.dropdown-menu li a:hover {
-    background: #30204d;
+.dropdown-menu a:hover {
     color: #00e5ff;
+    background: #30204d;
     border-radius: 6px;
 }
 
-.dropdown:hover .dropdown-menu {
-    display: block;
+.dropdown-menu span {
+    color: #81768f;
 }
