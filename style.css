@@ -67,7 +67,12 @@ body {
 }
 
 
-/* Projects dropdown */
+
+/* Navbar dropdown */
+.navbar {
+    position: relative;
+    overflow: visible;
+}
 
 .dropdown {
     position: relative;
@@ -76,7 +81,6 @@ body {
 .dropdown-menu {
     display: none;
     position: absolute;
-
     top: calc(100% + 15px);
     left: 50%;
     transform: translateX(-50%);
@@ -98,20 +102,15 @@ body {
     display: block;
 }
 
-.dropdown-menu a,
-.dropdown-menu span {
+.dropdown-menu a {
     display: block;
     padding: 12px;
     color: white;
     text-decoration: none;
-}
-
-.dropdown-menu a:hover {
-    color: #00e5ff;
-    background: #30204d;
     border-radius: 6px;
 }
 
-.dropdown-menu span {
-    color: #81768f;
+.dropdown-menu a:hover {
+    background: #30204d;
+    color: #00e5ff;
 }
