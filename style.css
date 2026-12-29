@@ -65,3 +65,42 @@ body {
     transform: translateY(-2px);
     box-shadow: 0 0 18px #7b2cff;
 }
+
+/* Projects dropdown */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 180px;
+    padding: 10px 0;
+
+    background: #171027;
+    border: 1px solid #38245c;
+    border-radius: 8px;
+
+    list-style: none;
+    z-index: 100;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+    background: #30204d;
+    color: #00e5ff;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
