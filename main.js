@@ -5,6 +5,7 @@ const dropdown = document.querySelector('.dropdown');
 
 menuToggle.addEventListener('click', () => {
     navLinks.classList.toggle('active');
+    menuToggle.innerHTML = navLinks.classList.contains('active') ? '&times;' : '&#9776;';
 });
 
 dropdownToggle.addEventListener('click', (e) => {
